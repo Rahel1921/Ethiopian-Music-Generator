@@ -4,6 +4,7 @@
     <link rel="stylesheet" href="src/styles.css" />
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <script src="https://unpkg.com/typewriter-effect@3/dist/core.js"></script>
     <title>Ethiopian Music Generator</title>
   </head>
   <body>
@@ -12,7 +13,7 @@
         <h1>Ethiopian Music Generator</h1>
       </header>
       <main>
-        <form>
+        <form id="music-generator-form">
           <input
             type="text"
             placeholder="Enter the music type"
@@ -23,11 +24,7 @@
           />
           <input type="submit" value="Generate Music" class="input-btn" />
         </form>
-        <div class="ethiopian-music">
-          <p>
-            Zefen (Modern Ethiopian Pop) <br />Tigrinya Music (including Guayla)
-          </p>
-        </div>
+        <div class="ethiopian-music" id="ethiopian-music"></div>
       </main>
       <footer>
         coded by Rahel Hailu and
