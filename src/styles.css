@@ -1,7 +1,23 @@
 body {
-  background: red;
+  background: #f4f4f4;
 }
 h1 {
   text-align: center;
-  color: #333;
+  color: red;
+}
+p {
+  font-size: 16px;
+  line-height: 1.5;
+  color: #666;
+  text-align: center;
+}
+footer {
+  text-align: center;
+  padding: 20px;
+  background: #333;
+  color: #fff;
+}
+footer a {
+  color: red;
+  text-decoration: none;
 }
