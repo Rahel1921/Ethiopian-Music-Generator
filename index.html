@@ -7,34 +7,42 @@
     <title>Ethiopian Music Generator</title>
   </head>
   <body>
-    <header>
-      <h1>Ethiopian Music Generator</h1>
-    </header>
-    <main>
-      <p>Welcome to the Ethiopian Music Generator!</p>
-      <form>
-        <input
-          type="text"
-          placeholder="Enter the music type"
-          autofocus
-          required
-          autocomplete="off"
-        />
-        <input type="submit" value="Generate Music" />
-      </form>
-    </main>
-    <footer>
-      coded by Rahel Hailu and
-      <a
-        href="https://github.com/rahel1921/ethiopian-music-generator"
-        target="_blank"
-        >Open-source on GitHub</a
-      >
-      and is
-      <a href="https://ethiopianmusicgenerator.netlify.app/" target="_blank"
-        >hosted on Netlify</a
-      >.
-    </footer>
+    <div class="container">
+      <header>
+        <h1>Ethiopian Music Generator</h1>
+      </header>
+      <main>
+        <form>
+          <input
+            type="text"
+            placeholder="Enter the music type"
+            autofocus
+            required
+            autocomplete="off"
+            class="input-field"
+          />
+          <input type="submit" value="Generate Music" class="input-btn" />
+        </form>
+        <div class="ethiopian-music">
+          <p>
+            Zefen (Modern Ethiopian Pop) <br />Tigrinya Music (including Guayla)
+          </p>
+        </div>
+      </main>
+      <footer>
+        coded by Rahel Hailu and
+        <a
+          href="https://github.com/rahel1921/ethiopian-music-generator"
+          target="_blank"
+          >Open-source on GitHub</a
+        >
+        and is
+        <a href="https://ethiopianmusicgenerator.netlify.app/" target="_blank"
+          >hosted on Netlify</a
+        >.
+      </footer>
+    </div>
+
     <script src="src/index.js"></script>
   </body>
 </html>

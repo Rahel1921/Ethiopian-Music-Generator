@@ -1,1 +1,71 @@
+body {
+  background-color: #faeff8;
+  font-family: Arial, sans-serif;
+}
+header {
+  margin-bottom: 40px;
+}
 
+.container {
+  max-width: 800px;
+  margin: 0 auto;
+  padding: 100px;
+}
+h1 {
+  text-align: center;
+  font-size: 36px;
+  color: #333;
+  margin-bottom: 20px;
+}
+
+form {
+  padding: 30px;
+  background-color: white;
+  box-shadow: 0px 20px 60px rgba(65, 50, 100, 0.08);
+  border-radius: 10px;
+  display: flex;
+  margin-bottom: 30px;
+}
+.input-field {
+  padding: 10px;
+  font-size: 16px;
+  line-height: 1.5;
+  border: 1px solid #331919;
+  border-radius: 40px;
+  width: 80%;
+  margin-right: 10px;
+}
+.input-btn {
+  padding: 10px 20px;
+  font-size: 16px;
+  background-color: #331919;
+  color: white;
+  border: 1px solid #331919;
+  border-radius: 40px;
+  cursor: pointer;
+  transition: 200ms ease-in-out;
+}
+.input-btn:hover {
+  background-color: white;
+  color: #331919;
+  border: 1px solid #331919;
+  transform: scale(1.05);
+}
+
+.ethiopian-music {
+  background-color: #ffff;
+  padding: 20px;
+  border-left: 3px solid #331919;
+  border-radius: 2px;
+  box-shadow: 0px 20px 60px rgba(65, 50, 100, 0.08);
+}
+footer {
+  text-align: center;
+  margin-top: 50px;
+  font-size: 14px;
+  color: #666;
+}
+a {
+  color: #331919;
+  text-decoration: none;
+}
