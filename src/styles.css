@@ -1,71 +1,224 @@
+@import url("https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Inter:wght@400;500;600&display=swap");
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
 body {
-  background-color: #faeff8;
-  font-family: Arial, sans-serif;
-}
-header {
-  margin-bottom: 40px;
-}
-
-.container {
-  max-width: 800px;
-  margin: 0 auto;
-  padding: 100px;
-}
-h1 {
-  text-align: center;
-  font-size: 36px;
-  color: #333;
-  margin-bottom: 20px;
-}
-
-form {
-  padding: 30px;
-  background-color: white;
-  box-shadow: 0px 20px 60px rgba(65, 50, 100, 0.08);
-  border-radius: 10px;
+  font-family: "Inter", sans-serif;
+  min-height: 100vh;
   display: flex;
-  margin-bottom: 30px;
-}
-.input-field {
-  padding: 10px;
-  font-size: 16px;
-  line-height: 1.5;
-  border: 1px solid #331919;
-  border-radius: 40px;
-  width: 80%;
-  margin-right: 10px;
-}
-.input-btn {
-  padding: 10px 20px;
-  font-size: 16px;
-  background-color: #331919;
-  color: white;
-  border: 1px solid #331919;
-  border-radius: 40px;
-  cursor: pointer;
-  transition: 200ms ease-in-out;
-}
-.input-btn:hover {
-  background-color: white;
-  color: #331919;
-  border: 1px solid #331919;
-  transform: scale(1.05);
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 40px 20px;
+  color: #f8f5f0;
+  /* Rich midnight gradient with a subtle warm glow */
+  background: radial-gradient(
+    circle at top center,
+    #241046 0%,
+    #0d0424 65%,
+    #070214 100%
+  );
 }
 
-.ethiopian-music {
-  background-color: #ffff;
-  padding: 20px;
-  border-left: 3px solid #331919;
-  border-radius: 2px;
-  box-shadow: 0px 20px 60px rgba(65, 50, 100, 0.08);
+/* Main container (optional wrapper if you have one) */
+.container {
+  width: 100%;
+  max-width: 680px;
+  margin: 0 auto;
 }
-footer {
+
+/* Title */
+h1 {
+  font-family: "Playfair Display", serif;
+  font-size: clamp(2rem, 5vw, 3rem);
+  font-weight: 700;
   text-align: center;
-  margin-top: 50px;
-  font-size: 14px;
-  color: #666;
+  letter-spacing: 0.5px;
+  margin-bottom: 32px;
+  background: linear-gradient(90deg, #ffffff 0%, #f3d285 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
 }
-a {
-  color: #331919;
+
+/* Form card */
+#music-generator-form {
+  width: 100%;
+  max-width: 640px;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 18px;
+  background: rgba(255, 255, 255, 0.08);
+  border: 1px solid rgba(255, 255, 255, 0.16);
+  border-radius: 20px;
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  box-shadow: 0 20px 50px rgba(0, 0, 0, 0.45);
+  margin-bottom: 24px;
+}
+
+/* Input field */
+#type-input {
+  flex: 1;
+  padding: 15px 22px;
+  font-family: "Inter", sans-serif;
+  font-size: 1rem;
+  color: #ffffff;
+  background: rgba(13, 4, 36, 0.65);
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  border-radius: 50px;
+  outline: none;
+  transition:
+    border-color 0.25s ease,
+    box-shadow 0.25s ease;
+}
+
+#type-input::placeholder {
+  color: rgba(255, 255, 255, 0.55);
+}
+
+#type-input:focus {
+  border-color: #f3d285;
+  box-shadow: 0 0 0 4px rgba(243, 210, 133, 0.18);
+}
+
+/* Submit button */
+button,
+input[type="submit"] {
+  padding: 15px 28px;
+  font-family: "Inter", sans-serif;
+  font-size: 0.95rem;
+  font-weight: 600;
+  color: #16082d;
+  background: linear-gradient(135deg, #f3d285 0%, #d49b38 100%);
+  border: none;
+  border-radius: 50px;
+  cursor: pointer;
+  white-space: nowrap;
+  transition:
+    transform 0.2s ease,
+    box-shadow 0.2s ease,
+    filter 0.2s ease;
+}
+
+button:hover,
+input[type="submit"]:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 8px 24px rgba(212, 155, 56, 0.4);
+  filter: brightness(1.05);
+}
+
+button:active,
+input[type="submit"]:active {
+  transform: translateY(0);
+}
+
+/* Output box */
+#ethiopian-music {
+  width: 100%;
+  max-width: 640px;
+  padding: 28px 32px;
+  background: #faf0d6;
+  color: #1e1233;
+  border-radius: 18px;
+  border-left: 5px solid #d49b38;
+  box-shadow: 0 20px 50px rgba(0, 0, 0, 0.4);
+  line-height: 1.7;
+  font-size: 1rem;
+  animation: fadeIn 0.4s ease;
+}
+
+#ethiopian-music h3 {
+  font-family: "Playfair Display", serif;
+  font-size: 1.4rem;
+  color: #2c120d;
+  margin-bottom: 8px;
+}
+
+#ethiopian-music p {
+  color: #463a5c;
+  margin-bottom: 14px;
+}
+
+#ethiopian-music p:last-child {
+  margin-bottom: 0;
+}
+
+/* Hidden state (used by your JS) */
+.hidden {
+  display: none;
+}
+
+/* Loading pulse animation */
+.generating {
+  color: #6b538a;
+  font-weight: 500;
+  animation: pulse 1.4s ease-in-out infinite;
+}
+
+/* Footer */
+footer {
+  margin-top: 32px;
+  text-align: center;
+  font-size: 0.85rem;
+  color: rgba(255, 255, 255, 0.6);
+  line-height: 1.6;
+}
+
+footer a {
+  color: #f3d285;
   text-decoration: none;
+  font-weight: 500;
+  transition:
+    color 0.2s ease,
+    text-decoration 0.2s ease;
+}
+
+footer a:hover {
+  color: #ffffff;
+  text-decoration: underline;
+}
+
+/* Animations */
+@keyframes pulse {
+  0%,
+  100% {
+    opacity: 1;
+  }
+  50% {
+    opacity: 0.45;
+  }
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(8px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* Mobile responsiveness */
+@media (max-width: 560px) {
+  #music-generator-form {
+    flex-direction: column;
+    padding: 16px;
+  }
+
+  #type-input,
+  button,
+  input[type="submit"] {
+    width: 100%;
+  }
+
+  #ethiopian-music {
+    padding: 22px;
+  }
 }

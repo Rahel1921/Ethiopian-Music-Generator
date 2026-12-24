@@ -5,6 +5,7 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <script src="https://unpkg.com/typewriter-effect@3/dist/core.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/axios@1.20.0/dist/axios.min.js"></script>
     <title>Ethiopian Music Generator</title>
   </head>
   <body>
@@ -16,11 +17,13 @@
         <form id="music-generator-form">
           <input
             type="text"
-            placeholder="Enter the music type"
+            placeholder="Enter an Ethiopian musician's name"
+            ...
             autofocus
             required
             autocomplete="off"
             class="input-field"
+            id="type-input"
           />
           <input type="submit" value="Generate Music" class="input-btn" />
         </form>
