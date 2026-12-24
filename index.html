@@ -15,18 +15,25 @@
       </header>
       <main>
         <form id="music-generator-form">
-          <input
-            type="text"
-            placeholder="Enter an Ethiopian musician's name"
-            ...
-            autofocus
-            required
-            autocomplete="off"
-            class="input-field"
-            id="type-input"
-          />
+          <div class="input-group">
+            <input
+              type="text"
+              placeholder="Enter an Ethiopian musician's name"
+              ...
+              autofocus
+              required
+              autocomplete="off"
+              class="input-field"
+              id="type-input"
+            />
+            <small class="hint"
+              >i.e:<span>Aster Aweke</span>, <span>Tizita</span>,
+              <span>Ambassel</span>, or <span>Mulatu Astatke</span></small
+            >
+          </div>
           <input type="submit" value="Generate Music" class="input-btn" />
         </form>
+
         <div class="ethiopian-music" id="ethiopian-music"></div>
       </main>
       <footer>

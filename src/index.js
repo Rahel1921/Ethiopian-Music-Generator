@@ -35,6 +35,12 @@ function songGenerator(event) {
       musicKey.innerHTML = `<p>Could not load songs right now. Please try again.</p>`;
     });
 }
+document.querySelectorAll(".hint span").forEach((hint) => {
+  hint.style.cursor = "pointer";
+  hint.addEventListener("click", () => {
+    document.querySelector("#type-input").value = hint.textContent;
+  });
+});
 
 let song = document.querySelector("#music-generator-form");
 song.addEventListener("submit", songGenerator);
